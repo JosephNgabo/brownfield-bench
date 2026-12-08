@@ -1,0 +1,18 @@
+name: check-tasks
+
+# Every push proves each task is valid:
+# hidden tests fail at the start, and pass with the reference solution
+# without breaking the repo's own tests.
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 bench.py list
+      - run: python3 bench.py check -v

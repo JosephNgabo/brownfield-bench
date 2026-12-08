@@ -1,0 +1,12 @@
+[
+  {
+    "task": "01-shots-on-target",
+    "solver": "human",
+    "passed": true,
+    "pass_to_pass": true,
+    "fail_to_pass": true,
+    "graded_at": "2026-12-08T10:27:49+00:00",
+    "lines_added": 1,
+    "lines_removed": 1
+  }
+]

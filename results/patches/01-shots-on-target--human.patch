@@ -1,0 +1,13 @@
+diff --git a/consumer/match_logic.py b/consumer/match_logic.py
+index f823a8d..e718d5e 100644
+--- a/consumer/match_logic.py
++++ b/consumer/match_logic.py
+@@ -18,7 +18,7 @@ BREAK_NAMES = {
+     4: "End of extra time",
+     5: "Full time",
+ }
+-ON_TARGET = {"Goal", "Saved To Post"}
++ON_TARGET = {"Goal", "Saved", "Saved To Post"}
+ OUTCOME_TEXT = {
+     "Off T": "off target",
+     "Wayward": "off target",
